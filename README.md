@@ -23,7 +23,7 @@
 輸出該筆測資之對應訊息於一列並換行。
 ## 程式碼解答
 ```cpp
-// #include <iostream>
+#include <iostream>
 #include <string>
 
 using namespace std;
